@@ -97,6 +97,35 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(legalServiceJsonLd) }}
         />
         {children}
+
+        <footer
+          aria-label="Dati professionali"
+          className="border-t border-white/10 bg-[#100d0b] text-[#ddd1c2]"
+        >
+          <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 pb-24 pt-5 text-sm sm:px-6 md:flex-row md:items-start md:justify-between md:pb-5 lg:px-8">
+            <div className="space-y-1">
+              <p>Avv. Giuseppe Pitaro · Titolo professionale conseguito in Italia</p>
+              <p>Ordine degli Avvocati di Catanzaro</p>
+              <p>P. IVA 02024040798</p>
+            </div>
+
+            <div className="flex flex-col gap-1">
+              <a
+                href="https://www.gazzettaufficiale.it/eli/id/2026/11/25/26G00237/sg"
+                className="underline underline-offset-4 hover:text-white"
+              >
+                Ordinamento forense (d.lgs. 216/2026)
+              </a>
+              <a
+                href="https://www.ordineavvocatict.it/area-avvocati/deontologia/"
+                className="underline underline-offset-4 hover:text-white"
+              >
+                Codice deontologico forense
+              </a>
+            </div>
+          </div>
+        </footer>
+
         <Analytics />
       </body>
     </html>
