@@ -117,7 +117,7 @@ export default function RootLayout({ children }) {
                 Ordinamento forense (d.lgs. 216/2026)
               </a>
               <a
-                href="https://www.ordineavvocatict.it/area-avvocati/deontologia/"
+                href="https://www.consiglionazionaleforense.it/documents/20182/40227/NUOVO+CODICE+DEONTOLOGICO+FORENSE++-+agg.+2026.pdf/8abe438b-a6fd-b8a6-9009-abaf35005f7b?t=1775579120221"
                 className="underline underline-offset-4 hover:text-white"
               >
                 Codice deontologico forense
