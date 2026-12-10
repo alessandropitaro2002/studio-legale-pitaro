@@ -1,4 +1,5 @@
 "use client";
+import { PrivacyMap } from "./privacy-controls";
 
 import { useEffect, useState } from "react";
 import {
@@ -611,16 +612,7 @@ export default function LandingPage() {
               </div>
 
               <div className="mt-8 overflow-hidden rounded-[1.8rem] border border-white/10 bg-white/5 shadow-lg">
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3104.5940077166874!2d16.588876077191703!3d38.910398545935045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13400657afc14ba3%3A0x8cdb558eff6af5fd!2sAvv.%20Giuseppe%20Pitaro%20detto%20Pino!5e0!3m2!1sit!2sit!4v1776531339489!5m2!1sit!2sit"
-                  width="100%"
-                  height="280"
-                  style={{ border: 0 }}
-                  allowFullScreen=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Mappa Studio Legale Giuseppe Pitaro"
-                />
+                <PrivacyMap height={280} />
               </div>
             </div>
 
