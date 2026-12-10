@@ -204,12 +204,51 @@ export default function PrivacyPolicyPage() {
               tutelare i diritti del Titolare.
             </p>
 
-            <h2>9. Link a servizi esterni</h2>
+                       <h2>9. Google Maps, statistiche e preferenze privacy</h2>
+
+            <h3>Google Maps</h3>
             <p>
-              Il sito può contenere collegamenti a servizi esterni, quali email,
-              telefono o WhatsApp. L’utilizzo di tali servizi avviene su
-              iniziativa dell’utente ed è regolato dalle rispettive condizioni
-              d’uso e informative privacy dei relativi fornitori.
+              La mappa incorporata mostra la posizione dello Studio e viene
+              caricata solo dopo il consenso dell’utente. Quando la mappa
+              viene caricata, il browser si collega a Google, che può ricevere
+              l’indirizzo IP e informazioni tecniche sul browser e sul
+              dispositivo. L’utente può consultare le{" "}
+              <a href="https://policies.google.com/privacy?hl=it">
+                norme sulla privacy di Google
+              </a>{" "}
+              e aprire Google Maps tramite il link esterno anche senza
+              attivare la mappa incorporata.
+            </p>
+
+            <h3>Vercel Web Analytics</h3>
+            <p>
+              Lo Studio utilizza Vercel Web Analytics per misurare le visite
+              al sito dopo il consenso dell’utente. Le informazioni
+              utilizzate per le statistiche possono includere le pagine
+              visitate, l’orario della visita, la provenienza del traffico
+              e informazioni sul dispositivo e sul browser. Vercel descrive
+              il funzionamento del servizio nella{" "}
+              <a href="https://vercel.com/docs/analytics/privacy-policy">
+                documentazione sulla privacy di Web Analytics
+              </a>.
+            </p>
+
+            <h3>Scelta e revoca del consenso</h3>
+            <p>
+              La base giuridica dei trattamenti dello Studio relativi a queste
+              funzionalità è il consenso, ai sensi dell’art. 6, par. 1, lett. a)
+              del GDPR. Le due opzioni sono facoltative e possono essere
+              attivate separatamente. La scelta è memorizzata nel browser.
+              L’utente può modificarla o revocare il consenso in qualsiasi
+              momento dal pulsante «Preferenze privacy» in fondo a ogni pagina.
+              La revoca non pregiudica la liceità del trattamento precedente.
+            </p>
+
+            <h3>Link a servizi esterni</h3>
+            <p>
+              I collegamenti esterni, come quelli a Google Maps e WhatsApp, si
+              aprono su iniziativa dell’utente. Ai servizi esterni si applicano
+              le condizioni d’uso e le informative dei rispettivi fornitori.
             </p>
             <p>
               Il Titolare non risponde dei trattamenti effettuati da siti o
