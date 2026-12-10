@@ -1,5 +1,5 @@
 import "./globals.css";
-import { Analytics } from "@vercel/analytics/react";
+import { PrivacyProvider, PrivacySettingsButton } from "./privacy-controls";
 
 export const metadata = {
   metadataBase: new URL("https://www.studiolegalepitaro.it"),
@@ -96,7 +96,8 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(legalServiceJsonLd) }}
         />
-        {children}
+        <PrivacyProvider>
+          {children}
 
         <footer
           aria-label="Dati professionali"
@@ -122,11 +123,12 @@ export default function RootLayout({ children }) {
               >
                 Codice deontologico forense
               </a>
+              <PrivacySettingsButton />
             </div>
           </div>
         </footer>
 
-        <Analytics />
+        </PrivacyProvider>
       </body>
     </html>
   );
