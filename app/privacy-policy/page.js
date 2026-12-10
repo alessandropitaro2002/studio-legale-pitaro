@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
           </h1>
 
           <p className="mt-4 text-sm text-[#6d6053]">
-            Ultimo aggiornamento: 18/04/2026
+            Ultimo aggiornamento: 10/12/2026
           </p>
 
           <div className="mt-6">
